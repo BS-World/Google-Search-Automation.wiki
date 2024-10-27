@@ -124,13 +124,3 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-### How to Create the Wiki on GitHub
-
-1. Navigate to your GitHub repository.
-2. Click on the "Wiki" tab at the top.
-3. Click on the "Create the first page" button.
-4. Create a new page for each section outlined above, using the suggested content.
-5. Use Markdown formatting to structure the text properly.
-6. Save changes and link to other pages as needed.
-
-Once you have your Wiki set up, it will serve as great documentation for users and contributors to your project!
